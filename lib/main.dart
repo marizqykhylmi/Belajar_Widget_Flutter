@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:widget_dasar/belajar_listview.dart';
 import 'package:widget_dasar/dashboard_ui.dart';
+import 'package:widget_dasar/drawer.dart';
+import 'package:widget_dasar/home_page.dart';
+import 'package:widget_dasar/settings_ui.dart';
 
 
 void main() {
@@ -15,7 +19,15 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Widget Dasar Flutter',
       debugShowCheckedModeBanner: false,
-      home: DashboardUiPage(),
+      initialRoute: "/",
+      routes: {
+        "/": (context) => DrawerPage(),
+        "/home": (context) => HomePage(), //route:context
+        "/cashier": (context) => CashierPage(),
+        "/dashboard": (context) => DashboardUiPage(),
+        "/settings": (context) => SettingsUi(),
+        
+      },
     );
   }
 }
