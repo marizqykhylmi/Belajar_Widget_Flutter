@@ -3,6 +3,7 @@ import 'package:widget_dasar/belajar_listview.dart';
 import 'package:widget_dasar/dashboard_ui.dart';
 import 'package:widget_dasar/drawer.dart';
 import 'package:widget_dasar/home_page.dart';
+import 'package:widget_dasar/pages/anime_page.dart';
 import 'package:widget_dasar/pages/weather.dart';
 import 'package:widget_dasar/pages/weather_update.dart';
 import 'package:widget_dasar/settings_ui.dart';
@@ -32,6 +33,7 @@ class MyApp extends StatelessWidget {
         "/animation": (context) => AnimationPage(),
         "/weather": (context) => WeatherPage(),
         "/weather_update": (context) => WeatherUpdatePage(),
+        "/animeAPI": (context) => AnimePage(),
         
       },
     );

@@ -112,6 +112,14 @@ class DrawerPage extends StatelessWidget {
             ),
             Divider(),
 
+            ListTile(
+              title: Text("Anime API"),
+              onTap: () { 
+                Navigator.pushNamed(context, "/animeAPI");
+              },
+            ),
+            Divider(),
+
           ],
         ),
       ),

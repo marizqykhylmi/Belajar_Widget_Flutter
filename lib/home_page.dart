@@ -10,7 +10,7 @@ class HomePage extends StatelessWidget {
       backgroundColor: Colors.white,
       appBar: AppBar(
         title: Text("Carrier", style: TextStyle(fontWeight: FontWeight.bold),),
-        automaticallyImplyLeading: false,
+        
       ),
       body: Column(
         children: [
